@@ -22,8 +22,8 @@ A Flask-based integration service that connects Slack workspaces with SectorFlow
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-org/slack-sectorflow-integration.git
-cd slack-sectorflow-integration
+git clone https://github.com/Rukundo-Bahati/Slack-SectorFlow-Integration-Service.git
+cd Slack-SectorFlow-Integration-Service
 ```
 
 ### 2. Create Virtual Environment
